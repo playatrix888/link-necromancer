@@ -1,0 +1,17 @@
+{
+  "name": "link-necromancer",
+  "version": "1.0.0",
+  "description": "Auto-heals dead URLs in markdown by fetching snapshots from the Wayback Machine",
+  "main": "index.js",
+  "bin": {
+    "link-necro": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "node-fetch": "^2.7.0"
+  }
+}
